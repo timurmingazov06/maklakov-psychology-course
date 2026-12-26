@@ -1,8 +1,6 @@
 name: Publish course
 on:
   workflow_dispatch:
-  release:
-    types: [published]
 
 permissions:
   contents: read
